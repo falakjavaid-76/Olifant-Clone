@@ -1,0 +1,130 @@
+/* ==========================================================
+   HOME PAGE - theme tokens + shared helpers
+   (import this once, in home.jsx)
+   ========================================================== */
+.home-page {
+  --cs-ink: #19130d;
+  --cs-ivory: #fffef9;
+  --cs-cream: #fef5da;
+  --cs-yellow: #ffd046;
+  --cs-green-bg: #d0e0c9;
+  --cs-dark: #0f0b08;
+
+  /* Section 12 customizable theme tokens */
+  --cs-cta12-bg: #ffd046;
+  --cs-cta12-notch: #fffef9;
+  --cs-cta12-text: #19130d;
+  --cs-cta12-subtext: #2b2319;
+  --cs-cta12-btn-bg: #0f0b08;
+  --cs-cta12-btn-color: #ffd046;
+  --cs-cta12-btn-slide-bg: #fffef9;
+  --cs-cta12-btn-slide-color: #19130d;
+
+  --cs-font-display: 'Wulkan Display', Georgia, 'Times New Roman', serif;
+  --cs-font-sans: 'Satoshi', Arial, sans-serif;
+
+  --home-gold: #7a5c05;
+  --home-line: #e6dfc9;
+  --home-text: #3b352c;
+  --home-muted: #5a5245;
+
+  font-family: var(--cs-font-sans);
+  color: var(--cs-ink);
+  background: var(--cs-ivory);
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+.home-page *,
+.home-page *::before,
+.home-page *::after { box-sizing: border-box; }
+
+:where(.home-page) img { max-width: 100%; }
+/* :where() keeps this reset at zero specificity, so every link class below wins */
+:where(.home-page) a { color: inherit; text-decoration: none; }
+
+/* ----- shared section header pieces ----- */
+.home-eyebrow {
+  display: block;
+  margin: 0 0 12px;
+  text-align: center;
+  font-family: var(--cs-font-sans);
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.3;
+  color: var(--home-gold);
+}
+
+.home-h2 {
+  margin: 0 auto 16px;
+  text-align: center;
+  font-family: var(--cs-font-display);
+  font-size: clamp(2.25rem, 4.1vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1.14;
+  letter-spacing: -0.01em;
+  color: var(--cs-ink);
+  text-wrap: balance;
+}
+
+.home-lead {
+  margin: 0 auto;
+  max-width: 780px;
+  text-align: center;
+  font-family: var(--cs-font-sans);
+  font-size: 1.25rem;
+  line-height: 1.5;
+  color: var(--home-text);
+  text-wrap: pretty;
+}
+
+/* ----- zig-zag edge that hangs from the top of a section ----- */
+.cs-zz-top {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -1px;
+  height: 18px;
+  background-repeat: repeat-x;
+  background-size: 24px 18px;
+  pointer-events: none;
+  z-index: 4;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='18'%3E%3Cpath d='M0 0 L12 12 L24 0 Z' fill='%23fef5da'/%3E%3C/svg%3E");
+}
+.cs-zz-top.is-ivory {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='18'%3E%3Cpath d='M0 0 L12 12 L24 0 Z' fill='%23fffef9'/%3E%3C/svg%3E");
+}
+.cs-zz-top.is-dark {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='18'%3E%3Cpath d='M0 0 L12 12 L24 0 Z' fill='%2319130d'/%3E%3C/svg%3E");
+}
+.cs-zz-top.is-sage {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='18'%3E%3Cpath d='M0 0 L12 12 L24 0 Z' fill='%23d0e0c9'/%3E%3C/svg%3E");
+}
+.cs-zz-top.is-sand {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='18'%3E%3Cpath d='M0 0 L12 12 L24 0 Z' fill='%23fbf6e9'/%3E%3C/svg%3E");
+}
+
+/* ----- hand-drawn underline (rs-osw-svg) ----- */
+.rs-osw-link {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 8px;
+  text-decoration: none;
+}
+.rs-osw-svg {
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 100%;
+  height: 4px;
+  fill: currentColor;
+  opacity: 1;
+  transition: opacity 0.2s ease;
+  pointer-events: none;
+}
+/* hides on hover - on the link itself, or on the card that holds it */
+.rs-osw-link:hover .rs-osw-svg,
+.rs-osw-host:hover .rs-osw-svg { opacity: 0; }
+
+/* ----- arrow that sits inside buttons / links ----- */
+.home-page .home-btn-arrow { display: inline-flex; align-items: center; }

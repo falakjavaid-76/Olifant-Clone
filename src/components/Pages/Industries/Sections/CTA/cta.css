@@ -1,0 +1,221 @@
+.ind-cta-wrapper {
+  background-color: #ffd046;
+  color: #19130d;
+  position: relative;
+  overflow-x: clip;
+}
+
+/* Main Gold Banner */
+.ind-cta-banner {
+  background-color: #ffd046;
+  padding: 68px 24px 82px;
+  text-align: center;
+}
+
+.ind-cta-banner::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -1px;
+  height: 18px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='18'%3E%3Cpath d='M0 0 L12 12 L24 0 Z' fill='%23fffef9'/%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-size: 24px 18px;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.ind-cta-inner {
+  max-width: 720px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ind-cta-title {
+  font-family: 'Wulkan Display', 'Times New Roman', serif;
+  font-weight: 500;
+  font-size: 46px;
+  line-height: 1.15;
+  margin: 0 auto 14px!important;
+  max-width: 760px;
+  color: #19130d;
+}
+
+.ind-cta-desc {
+  margin: 0 0 28px;
+  font-family: Satoshi, Arial, sans-serif;
+  font-size: 18px;
+  color: #3b352c;
+  margin: 0 auto 30px;
+  max-width: 620px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+/* Pill CTA Button with Left-to-Right Cream Wipe on Hover */
+.ind-cta-btn {
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #0f0b08;
+  color: #ffd046!important;
+  font-family: 'Wulkan Display', 'Times New Roman', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.35;
+  border-radius: 128px;
+  padding: 16px 32px;
+  text-decoration: none!important;
+  transition: color .2s;
+}
+
+.ind-cta-btn::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-color: #f7f4eb;
+  color: #19130d;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.28s ease;
+  z-index: 0;
+}
+
+.ind-cta-btn span {
+  position: relative;
+  z-index: 1;
+}
+
+.ind-cta-btn:hover {
+  color: #19130d!important;
+}
+
+.ind-cta-btn:hover::before {
+  transform: scaleX(1);
+}
+
+/* ==========================================================
+   GLOBAL SAFETY (applies to every file below, no extra space / no side bar)
+   ========================================================== */
+
+.ind-cta-wrapper{
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+.ind-cta-wrapper * {
+  box-sizing: border-box;
+}
+
+
+/* ==========================================================
+   RESPONSIVE  Media 
+   ========================================================== */
+/* ========  RESPONSIVE — DESKTOP  (min-width: 1200px)  ======== */
+@media (min-width: 1200px) {
+  .ind-cta-inner {
+    max-width: 720px;
+  }
+}
+
+/* ========  RESPONSIVE — LAPTOP  (max-width: 1199px) ======== */
+@media (max-width: 1199px) {
+  .ind-cta-banner {
+    padding: 60px 24px 72px;
+  }
+
+  .ind-cta-title {
+    font-size: clamp(32px, 3.8vw, 42px);
+  }
+
+  .ind-cta-desc {
+    font-size: 17px;
+    margin-bottom: 26px;
+  }
+
+  .ind-cta-btn {
+    font-size: 20px;
+    padding: 15px 30px;
+  }
+}
+
+/* ====== RESPONSIVE — TABLET  (max-width: 991px)  ======== */
+@media (max-width: 991px) {
+  .ind-cta-banner {
+    padding: 52px 20px 64px;
+  }
+
+  .ind-cta-title {
+    font-size: clamp(28px, 4vw, 36px);
+  }
+
+  .ind-cta-desc {
+    font-size: 16px;
+    margin-bottom: 24px;
+  }
+
+  .ind-cta-btn {
+    font-size: 19px;
+    padding: 14px 28px;
+  }
+}
+
+/* ========  RESPONSIVE — MOBILE  (max-width: 767px)  ======== */
+@media (max-width: 767px) {
+  .ind-cta-banner {
+    padding: 44px 16px 56px;
+  }
+
+  .ind-cta-title {
+    font-size: clamp(24px, 6.6vw, 30px);
+    line-height: 1.18;
+  }
+
+  .ind-cta-desc {
+    font-size: 15px;
+    margin-bottom: 22px;
+  }
+
+  .ind-cta-btn {
+    font-size: 17px;
+    padding: 13px 24px;
+  }
+}
+
+/* ========  RESPONSIVE — SMALL MOBILE (max-width: 480px) ======== */
+@media (max-width: 480px) {
+  .ind-cta-banner {
+    padding: 36px 12px 48px;
+  }
+
+  .ind-cta-title {
+    font-size: clamp(21px, 7vw, 25px);
+  }
+
+  .ind-cta-title br {
+    display: none;
+  }
+
+  .ind-cta-desc {
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+
+  .ind-cta-btn {
+    width: 100%;
+    max-width: 340px;
+    font-size: 16px;
+    padding: 12px 16px;
+    text-align: center;
+  }
+}
+
+

@@ -1,0 +1,10 @@
+/* ==========================================================
+   amazon-account-reinstatement.css
+   Shared layout, theme and ALL responsive rules (laptop, tablet,
+   mobile, small mobile) live in amazon-shared.css.
+   Only page specific tweaks go below.
+   ========================================================== */
+@import '../../amazon-shared.css';
+
+/* Suspension & reinstatement: the hub word is long, keep it inside the circle */
+.az-account-reinstatement .az-hub span { font-size: 1.1875rem; letter-spacing: -0.01em; }

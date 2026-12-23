@@ -1,0 +1,11 @@
+/* ==========================================================
+   amazon-dsp-management.css
+   Shared layout, theme and ALL responsive rules (laptop, tablet,
+   mobile, small mobile) live in amazon-shared.css.
+   Only page specific tweaks go below.
+   ========================================================== */
+@import '../../amazon-shared.css';
+
+/* DSP management: no founders / banner, FAQ opens with every answer visible */
+.az-dsp-management .az-hub span { font-size: 1.375rem; }
+.az-dsp-management .az-hero-foot { margin-top: 18px; }

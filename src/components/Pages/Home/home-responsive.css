@@ -1,0 +1,585 @@
+/* ==========================================================
+   RESPONSIVE  Media
+   Home page - add this block at the END of the CSS
+   (home.jsx imports it last, so it overrides the section files)
+
+   Files covered (in page order)
+   1)  Intro.css                  hero text, button, badges
+   2)  CaseStudiesGrid.css        10-logo results box
+   3)  WhyOlifant.css             dark "Why" section
+   4)  AmazonServicesSection.css  services grid + three ways
+   5)  ResultsCaseStudies.css     9 case-study cards
+   6)  IndustriesSection.css      8 industry cells
+   7)  ResearchSection.css        flagship + studies + flow
+   8)  ClientReviewsSection.css   founder videos + quote cards
+   9)  CompareSection.css         check / dash / cross matrix
+   10) FaqSection.css             accordion
+   11) CtaBannerSection.css       yellow CTA with 3 steps
+
+   Rule used everywhere: sizes shrink with the screen width
+   (clamp + vw), no sideways scroll, no extra empty space.
+   ========================================================== */
+
+/* ----------------------------------------------------------
+   GLOBAL SAFETY (all sizes) - no sideways scroll / no black bar
+   ---------------------------------------------------------- */
+.home-page { max-width: 100%; overflow-x: clip; }
+.home-page img,
+.home-page svg { max-width: 100%; }
+.home-page :where(h1, h2, h3, h4, p, li, span, a, b) { overflow-wrap: break-word; }
+.cs-zz-top { height: clamp(12px, 1.5vw, 18px); background-size: clamp(16px, 2vw, 24px) auto; }
+
+
+/* ========  RESPONSIVE — DESKTOP  (min-width: 1200px)  ======== */
+@media (min-width: 1200px) {
+  /* ALL SECTIONS - headings grow with the screen but stop at 56px */
+  .home-h2,
+  .why-olifant-title,
+  .home-cta-banner-title { font-size: clamp(2.5rem, 3.8vw, 3.5rem); }
+
+  /* 1) Intro - hero heading never above 48px */
+  .home-intro-heading { font-size: clamp(2.5rem, 3.5vw, 3rem); }
+
+  /* 5) ResultsCaseStudies - image height follows the card width */
+  .results-card-media { height: clamp(250px, 19.6vw, 280px); }
+}
+
+
+/* ========  RESPONSIVE — LAPTOP  (max-width: 1199px) ======== */
+@media (max-width: 1199px) {
+  /* ALL SECTIONS - shared header pieces */
+  .home-eyebrow { font-size: 0.95rem; margin-bottom: 10px; }
+  .home-h2 { font-size: clamp(2rem, 4.2vw, 2.75rem); margin-bottom: 14px; }
+  .home-lead { font-size: clamp(1rem, 1.7vw, 1.15rem); max-width: 680px; }
+
+  /* 1) Intro.css */
+  .home-intro-section { padding: clamp(48px, 5.4vw, 60px) 24px clamp(32px, 3.6vw, 40px); }
+  .home-intro-heading { font-size: clamp(2rem, 3.9vw, 2.6rem); margin-bottom: 18px; }
+  .home-intro-subtext { font-size: clamp(1.05rem, 1.9vw, 1.2rem); margin-bottom: 24px; }
+  .home-intro-btn { font-size: clamp(1.2rem, 2vw, 1.35rem); padding: 13px 28px; }
+  .home-intro-guarantee { margin-bottom: 20px; }
+  .home-intro-badge img { height: 40px; }
+
+  /* 2) CaseStudiesGrid.css */
+  .home-results-section { padding: 0 24px clamp(48px, 5.4vw, 60px); }
+  .home-result-card { padding: 22px 8px 20px; }
+  .home-result-logo-wrap { height: 48px; margin-bottom: 10px; }
+  .home-result-logo { max-width: clamp(96px, 11vw, 130px); max-height: 40px; }
+  .home-result-pill { font-size: clamp(0.9rem, 1.35vw, 1rem); padding: 3px 11px; margin-bottom: 10px; }
+  .home-result-label { font-size: clamp(0.85rem, 1.25vw, 0.95rem); }
+  .home-results-footer { margin-top: 24px; }
+
+  /* 3) WhyOlifant.css */
+  .why-olifant-section { padding: clamp(80px, 9vw, 104px) 24px clamp(84px, 9.6vw, 110px); }
+  .why-olifant-header { margin-bottom: clamp(36px, 4.4vw, 48px); }
+  .why-olifant-title { font-size: clamp(2rem, 4.2vw, 2.75rem); }
+  .why-olifant-subtext { font-size: clamp(1rem, 1.7vw, 1.15rem); margin-top: 16px; }
+  .why-card { padding: clamp(28px, 3.2vw, 36px) clamp(24px, 2.8vw, 32px) clamp(24px, 2.6vw, 28px); }
+  .why-card-heading { font-size: clamp(1.4rem, 2.5vw, 1.85rem); }
+  .why-card-text { font-size: clamp(1rem, 1.5vw, 1.1rem); }
+  .why-quote-text { font-size: clamp(1.1rem, 1.8vw, 1.25rem); }
+  .why-gold-link { font-size: 1rem; }
+  .why-founder-strip { margin-top: 36px; padding: 22px 26px; gap: 22px; }
+  .why-founder-avatar { width: 82px; height: 82px; }
+  .why-founder-quote { font-size: clamp(1.2rem, 2.2vw, 1.5rem); }
+  .why-founder-meta { font-size: 0.98rem; }
+
+  /* 4) AmazonServicesSection.css */
+  .home-services-section { padding: clamp(72px, 8vw, 92px) 24px clamp(76px, 8.4vw, 100px); }
+  .home-services-header { margin-bottom: 40px; }
+  .home-service-card { min-height: clamp(210px, 21vw, 250px); padding: 24px 24px 22px; gap: 22px; }
+  .home-service-card-title { font-size: clamp(1.4rem, 2.6vw, 1.9rem); }
+  .home-service-card-desc { font-size: clamp(0.92rem, 1.35vw, 1rem); }
+  .home-ways-block { margin-top: clamp(64px, 7.6vw, 88px); }
+  .home-ways-header { margin-bottom: 28px; }
+  .home-ways-title { font-size: clamp(1.75rem, 3.2vw, 2.3rem); }
+  .home-ways-grid { gap: 16px; }
+  .home-way-card { padding: 22px 22px 20px; }
+  .home-way-card:not(:last-child)::after { right: -12px; }
+  .home-way-title { font-size: clamp(1.45rem, 2.6vw, 1.9rem); }
+  .home-way-desc { font-size: clamp(0.95rem, 1.45vw, 1.02rem); margin-bottom: 18px; }
+  .home-way-best-for { font-size: 0.9rem; }
+  .home-off-amazon-bar { padding: 12px 12px 12px 20px; gap: 16px; }
+  .home-off-amazon-text { font-size: 1.02rem; }
+
+  /* 5) ResultsCaseStudies.css */
+  .results-showcase-section { padding: clamp(72px, 8vw, 92px) 24px clamp(64px, 7vw, 80px); }
+  .results-showcase-header { margin-bottom: 40px; }
+  .results-cards-grid { gap: 18px; }
+  .results-card-media { height: clamp(190px, 21vw, 250px); }
+  .results-card-logo-box { left: 18px; bottom: 14px; min-width: 92px; height: 46px; padding: 6px 12px; }
+  .results-card-body { padding: 22px 20px 20px; }
+  .results-card-stat { font-size: clamp(2.2rem, 4.2vw, 3.2rem); }
+  .results-card-desc { font-size: clamp(0.95rem, 1.45vw, 1.05rem); margin-bottom: 18px; }
+  .results-showcase-footer { margin-top: 32px; }
+
+  /* 6) IndustriesSection.css */
+  .home-ind-section { padding: clamp(64px, 7.2vw, 84px) 24px clamp(68px, 7.6vw, 88px); }
+  .home-ind-sub { margin-bottom: 40px; }
+  .home-ind-card { padding: 18px 16px 16px; }
+  .home-ind-card-title { font-size: clamp(1rem, 1.55vw, 1.1rem); }
+  .home-ind-card-brands { font-size: 0.9rem; }
+  .home-ind-more { margin-top: 28px; font-size: 1.05rem; }
+
+  /* 7) ResearchSection.css */
+  .home-research-section { padding: clamp(68px, 7.6vw, 88px) 24px clamp(64px, 7vw, 80px); }
+  .home-research-header { margin-bottom: 34px; }
+  .home-flagship-card { padding: clamp(30px, 3.4vw, 40px); }
+  .home-flagship-left { padding-right: 30px; }
+  .home-flagship-heading { font-size: clamp(1.9rem, 3.4vw, 2.5rem); }
+  .home-flagship-desc { font-size: 1.05rem; margin-bottom: 22px; }
+  .home-flagship-metrics { gap: 18px; padding: 12px 0 12px 24px; }
+  .home-flagship-stat { font-size: clamp(2.1rem, 4vw, 3rem); }
+  .home-flagship-metric-desc { font-size: 0.95rem; }
+  .home-ppc-grid { gap: 16px; }
+  .home-ppc-card { padding: 22px; }
+  .home-ppc-card-title { font-size: clamp(1.35rem, 2.2vw, 1.6rem); }
+  .home-ppc-stat { font-size: clamp(2.1rem, 3.8vw, 3rem); }
+  .home-ppc-desc { font-size: 1rem; margin-bottom: 18px; }
+  .home-workflow-item { padding: 20px 22px 22px; }
+  .home-workflow-title { font-size: 1.5rem; }
+  .home-workflow-desc { margin-left: 0; font-size: 0.98rem; }
+  .home-research-actions { margin-top: 28px; gap: 22px; }
+
+  /* 8) ClientReviewsSection.css */
+  .home-reviews-section { padding: clamp(72px, 8vw, 92px) 24px clamp(64px, 7vw, 80px); }
+  .home-reviews-header { margin-bottom: 36px; }
+  .home-video-grid { gap: 16px; }
+  .home-video-media { height: clamp(190px, 20.5vw, 240px); }
+  .home-video-badge { top: 12px; left: 16px; font-size: clamp(0.85rem, 1.3vw, 1rem); padding: 6px 14px; }
+  .home-video-bottom { padding: 14px 18px; }
+  .home-video-name { font-size: clamp(1.3rem, 2.2vw, 1.6rem); }
+  .home-video-role { font-size: 1rem; }
+  .home-video-play { width: 2.9rem; height: 2.9rem; }
+  .home-dark-reviews-grid { gap: 12px; margin-top: 40px; }
+  .home-dark-review-card { padding: 20px 18px 18px; border-radius: 18px; }
+  .home-dark-review-stat { font-size: clamp(2rem, 3.6vw, 3rem); }
+  .home-dark-review-stat-label { font-size: 0.98rem; margin-bottom: 14px; }
+  .home-dark-review-quote { font-size: 0.95rem; margin-bottom: 18px; }
+  .home-review-name { font-size: 1.12rem; }
+  .home-reviews-toggle-wrap { margin-top: 30px; }
+
+  /* 9) CompareSection.css */
+  .home-compare-section { padding: clamp(60px, 6.8vw, 76px) 24px 44px; }
+  .home-compare-header { margin-bottom: 30px; }
+  .home-compare-th { padding: 18px 8px 16px; font-size: clamp(0.88rem, 1.3vw, 1rem); }
+  .home-compare-feature { padding: 16px 18px; }
+  .home-compare-feature-title { font-size: clamp(1rem, 1.6vw, 1.12rem); }
+  .home-compare-feature-sub { font-size: 0.88rem; }
+  .home-compare-cell { padding: 14px 8px; }
+  .home-compare-cell-text { font-size: clamp(0.85rem, 1.25vw, 0.95rem); }
+  .home-compare-summary { padding: 16px 20px; font-size: 1.02rem; }
+
+  /* 10) FaqSection.css */
+  .home-faq-section { padding: clamp(48px, 5.4vw, 60px) 24px clamp(72px, 8vw, 92px); }
+  .home-faq-title { margin-bottom: 36px; }
+  .home-faq-trigger { padding: 19px 4px; }
+  .home-faq-question { font-size: clamp(1.02rem, 1.55vw, 1.12rem); }
+  .home-faq-answer { font-size: 1rem; }
+
+  /* 11) CtaBannerSection.css */
+  .home-cta-banner-section { padding: clamp(68px, 7.6vw, 88px) 24px clamp(64px, 7vw, 80px); }
+  .home-cta-banner-title { font-size: clamp(2rem, 4vw, 2.85rem); }
+  .home-cta-banner-subtitle { font-size: clamp(1.05rem, 1.8vw, 1.2rem); margin-bottom: 34px; }
+  .home-cta-steps { margin-bottom: 34px; }
+  .home-cta-step { padding: 0 18px; }
+  .home-cta-step-title { font-size: 1.15rem; }
+  .home-cta-step-desc { font-size: 1rem; }
+  .home-cta-banner-btn { font-size: clamp(1.3rem, 2.2vw, 1.5rem); padding: 14px 30px; }
+}
+
+
+/* ====== RESPONSIVE — TABLET  (max-width: 991px)  ======== */
+@media (max-width: 991px) {
+  /* ALL SECTIONS */
+  .home-h2 { font-size: clamp(1.85rem, 4.8vw, 2.35rem); }
+
+  /* 1) Intro.css */
+  .home-intro-heading { font-size: clamp(1.9rem, 5vw, 2.3rem); }
+  .home-intro-subtext { font-size: 1.1rem; max-width: 560px; }
+  .home-intro-badge img { height: 36px; }
+
+  /* 2) CaseStudiesGrid.css - still 5 across, smaller */
+  .home-result-card { padding: 18px 6px 16px; }
+  .home-result-logo-wrap { height: 42px; }
+  .home-result-logo { max-width: clamp(80px, 11vw, 104px); max-height: 34px; }
+  .home-result-pill { font-size: 0.85rem; padding: 3px 8px; gap: 4px; }
+  .home-result-label { font-size: 0.82rem; }
+
+  /* 3) WhyOlifant.css */
+  .why-olifant-title { font-size: clamp(1.85rem, 4.8vw, 2.35rem); }
+  .why-card { padding: 26px 22px 22px; }
+  .why-card-heading { font-size: clamp(1.3rem, 3vw, 1.6rem); }
+  .why-card-text { font-size: 0.98rem; }
+  .why-quote-text { font-size: 1.05rem; }
+  .why-author-name { font-size: 0.98rem; }
+  .why-founder-quote { font-size: clamp(1.1rem, 2.6vw, 1.3rem); }
+
+  /* 4) AmazonServicesSection.css - 2 columns, last card spans the row */
+  .home-services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .home-services-grid > .home-service-card:nth-child(n) {
+    border-right: 1px solid var(--home-line);
+    border-bottom: 1px solid var(--home-line);
+  }
+  .home-services-grid > .home-service-card:nth-child(2n) { border-right: 0; }
+  .home-services-grid > .home-service-card:last-child { grid-column: 1 / -1; border-right: 0; border-bottom: 0; min-height: 0; }
+  .home-service-card { min-height: 0; }
+  .home-ways-grid { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .home-way-card:not(:last-child)::after { display: none; }
+  .home-way-title { font-size: clamp(1.5rem, 3.6vw, 1.8rem); }
+  .home-way-desc { font-size: 1rem; }
+  .home-off-amazon-bar { flex-wrap: wrap; }
+
+  /* 5) ResultsCaseStudies.css - still 3 across */
+  .results-card-media { height: clamp(150px, 22vw, 200px); }
+  .results-card-logo-box { left: 12px; bottom: 10px; min-width: 76px; height: 38px; padding: 5px 9px; }
+  .results-card-body { padding: 16px 14px 16px; }
+  .results-card-stat { font-size: clamp(1.7rem, 4.6vw, 2.3rem); }
+  .results-card-desc { font-size: 0.9rem; margin-bottom: 14px; }
+  .results-card-link { font-size: 0.92rem; }
+
+  /* 6) IndustriesSection.css - 2 columns */
+  .home-ind-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .home-ind-grid > .home-ind-card:nth-child(n) {
+    border-right: 1px solid rgba(25, 19, 13, 0.1);
+    border-bottom: 1px solid rgba(25, 19, 13, 0.1);
+  }
+  .home-ind-grid > .home-ind-card:nth-child(2n) { border-right: 0; }
+  .home-ind-grid > .home-ind-card:nth-last-child(-n + 2) { border-bottom: 0; }
+
+  /* 7) ResearchSection.css */
+  .home-flagship-card { grid-template-columns: minmax(0, 1fr); }
+  .home-flagship-left { padding-right: 0; margin-bottom: 26px; }
+  .home-flagship-desc { max-width: none; }
+  .home-flagship-metrics { padding: 24px 0 0; border-left: 0; border-top: 1px solid rgba(255, 254, 249, 0.22); }
+  .home-ppc-card { padding: 18px; }
+  .home-ppc-card-title { font-size: clamp(1.15rem, 2.6vw, 1.35rem); }
+  .home-ppc-stat { font-size: clamp(1.7rem, 4.4vw, 2.3rem); }
+  .home-ppc-desc { font-size: 0.92rem; }
+  .home-ppc-link { font-size: 0.95rem; }
+  .home-workflow-item { padding: 16px 16px 18px; }
+  .home-workflow-title { font-size: 1.25rem; }
+  .home-workflow-desc { font-size: 0.9rem; }
+
+  /* 8) ClientReviewsSection.css */
+  .home-video-media { height: clamp(150px, 22vw, 200px); }
+  .home-video-name { font-size: clamp(1.1rem, 2.6vw, 1.35rem); }
+  .home-video-role { font-size: 0.92rem; }
+  .home-video-play { width: 2.5rem; height: 2.5rem; }
+  .home-dark-reviews-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  .home-dark-review-stat { font-size: clamp(2.2rem, 5.6vw, 2.9rem); }
+
+  /* 9) CompareSection.css */
+  .home-compare-th { padding: 14px 6px 12px; font-size: clamp(0.78rem, 1.5vw, 0.9rem); }
+  .home-compare-feature { padding: 14px 12px; }
+  .home-compare-feature-title { font-size: 0.98rem; }
+  .home-compare-feature-sub { font-size: 0.8rem; }
+  .home-compare-cell { padding: 12px 6px; }
+  .home-compare-cell-text { font-size: clamp(0.76rem, 1.35vw, 0.88rem); }
+
+  /* 11) CtaBannerSection.css */
+  .home-cta-banner-title { font-size: clamp(1.85rem, 4.8vw, 2.4rem); }
+  .home-cta-step { padding: 0 10px; }
+  .home-cta-step-desc { font-size: 0.95rem; }
+}
+
+
+/* ========  RESPONSIVE — MOBILE  (max-width: 767px)  ======== */
+@media (max-width: 767px) {
+  /* ALL SECTIONS */
+  .home-eyebrow { font-size: 0.9rem; margin-bottom: 8px; }
+  .home-h2 { font-size: clamp(1.6rem, 6.8vw, 1.95rem); line-height: 1.16; margin-bottom: 10px; }
+  .home-lead { font-size: 0.98rem; line-height: 1.5; }
+
+  /* 1) Intro.css */
+  .home-intro-section { padding: 36px 18px 28px; }
+  .home-intro-heading { font-size: clamp(1.65rem, 7vw, 2rem); line-height: 1.14; margin-bottom: 14px; }
+  .home-intro-heading br,
+  .home-intro-subtext br { display: none; }
+  .home-intro-subtext { font-size: 1rem; line-height: 1.5; margin-bottom: 20px; }
+  .home-intro-btn { font-size: 1.15rem; padding: 13px 24px; }
+  .home-intro-guarantee { font-size: 0.92rem; margin-bottom: 16px; }
+  .home-intro-trust { gap: 14px; }
+  .home-intro-badge { padding: 5px 9px; }
+  .home-intro-badge img { height: 34px; }
+  .home-intro-trust-sep { height: 34px; }
+
+  /* 2) CaseStudiesGrid.css - 2 across, 5 rows */
+  .home-results-section { padding: 0 16px 40px; }
+  .home-results-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); border-radius: 16px; }
+  .home-results-grid > .home-result-card:nth-child(n) {
+    border-right: 1px solid rgba(25, 19, 13, 0.1);
+    border-bottom: 1px solid rgba(25, 19, 13, 0.1);
+  }
+  .home-results-grid > .home-result-card:nth-child(2n) { border-right: 0; }
+  .home-results-grid > .home-result-card:nth-last-child(-n + 2) { border-bottom: 0; }
+  .home-result-card { padding: 18px 8px 16px; }
+  .home-result-logo { max-width: clamp(90px, 28vw, 130px); max-height: 38px; }
+  .home-result-pill { font-size: 0.92rem; padding: 3px 10px; }
+  .home-result-label { font-size: 0.88rem; }
+  .home-results-footer { margin-top: 20px; }
+
+  /* 3) WhyOlifant.css - one column */
+  .why-olifant-section { padding: 52px 16px 56px; }
+  .why-olifant-header { margin-bottom: 26px; }
+  .why-olifant-title { font-size: clamp(1.6rem, 6.8vw, 1.95rem); line-height: 1.16; }
+  .why-olifant-title br { display: none; }
+  .why-olifant-subtext { font-size: 0.98rem; margin-top: 12px; }
+  .why-olifant-grid { grid-template-columns: minmax(0, 1fr); border-radius: 16px; }
+  .why-card { display: flex; flex-direction: column; grid-row: auto; padding: 24px 20px 22px; }
+  .why-olifant-grid > .why-card:nth-child(n) { border-right: 0; border-bottom: 1px solid rgba(255, 254, 249, 0.2); }
+  .why-olifant-grid > .why-card:last-child { border-bottom: 0; }
+  .why-card-heading { font-size: 1.45rem; margin-bottom: 10px; }
+  .why-card-text { font-size: 0.98rem; margin-bottom: 16px; }
+  .why-quote-box { margin-bottom: 18px; }
+  .why-quote-box.is-empty { display: none; }
+  .why-quote-text { font-size: 1.05rem; }
+  .why-gold-link { align-self: flex-start; margin-top: auto; }
+  .why-founder-strip { flex-direction: column; text-align: center; margin-top: 24px; padding: 20px 18px; gap: 14px; border-radius: 16px; }
+  .why-founder-avatar { width: 72px; height: 72px; }
+  .why-founder-quote { font-size: 1.1rem; }
+  .why-founder-meta { font-size: 0.92rem; }
+
+  /* 4) AmazonServicesSection.css - one column */
+  .home-services-section { padding: 52px 16px 56px; }
+  .home-services-header { margin-bottom: 26px; }
+  .home-services-grid { grid-template-columns: minmax(0, 1fr); border-radius: 16px; }
+  .home-services-grid > .home-service-card:nth-child(n) { border-right: 0; border-bottom: 1px solid var(--home-line); grid-column: auto; }
+  .home-services-grid > .home-service-card:last-child { border-bottom: 0; }
+  .home-service-card { padding: 20px 18px 18px; gap: 14px; }
+  .home-service-card-title { font-size: 1.45rem; margin-bottom: 8px; }
+  .home-service-card-desc { font-size: 0.95rem; line-height: 1.5; }
+  .home-ways-block { margin-top: 48px; }
+  .home-ways-header { margin-bottom: 20px; }
+  .home-ways-title { font-size: clamp(1.5rem, 6.2vw, 1.8rem); }
+  .home-ways-subtitle { font-size: 0.95rem; }
+  .home-way-card { padding: 20px 18px 18px; border-radius: 16px; }
+  .home-way-title { font-size: 1.5rem; margin-bottom: 10px; }
+  .home-way-desc { font-size: 0.96rem; margin-bottom: 16px; }
+  .home-way-best-for { padding-top: 14px; font-size: 0.88rem; }
+  .home-off-amazon-bar { flex-direction: column; align-items: stretch; gap: 12px; padding: 16px; text-align: center; }
+  .home-off-amazon-text { font-size: 0.98rem; }
+  .home-off-amazon-actions { flex-direction: column; align-items: stretch; gap: 10px; }
+  .home-off-amazon-link { text-align: center; }
+  .home-off-amazon-btn { justify-content: center; padding: 13px 18px; font-size: 1rem; }
+
+  /* 5) ResultsCaseStudies.css - one column */
+  .results-showcase-section { padding: 52px 16px 52px; }
+  .results-showcase-header { margin-bottom: 26px; }
+  .results-cards-grid { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .results-card { border-radius: 16px; }
+  .results-card-media { height: clamp(170px, 46vw, 250px); }
+  .results-card-logo-box { left: 14px; bottom: 12px; min-width: 88px; height: 42px; }
+  .results-card-body { padding: 18px 16px 18px; }
+  .results-card-stat { font-size: clamp(2.2rem, 10vw, 2.9rem); }
+  .results-card-desc { font-size: 1rem; margin-bottom: 14px; }
+  .results-showcase-footer { margin-top: 24px; }
+  .results-all-btn { font-size: 1rem; padding: 13px 24px; }
+
+  /* 6) IndustriesSection.css - one column */
+  .home-ind-section { padding: 48px 16px 52px; }
+  .home-ind-sub { margin-bottom: 26px; font-size: 0.98rem; }
+  .home-ind-grid { grid-template-columns: minmax(0, 1fr); border-radius: 16px; }
+  .home-ind-grid > .home-ind-card:nth-child(n) { border-right: 0; border-bottom: 1px solid rgba(25, 19, 13, 0.1); }
+  .home-ind-grid > .home-ind-card:last-child { border-bottom: 0; }
+  .home-ind-card { padding: 16px 16px 14px; }
+  .home-ind-card-title { font-size: 1.05rem; }
+  .home-ind-more { margin-top: 22px; font-size: 1rem; }
+
+  /* 7) ResearchSection.css - everything stacks */
+  .home-research-section { padding: 52px 16px 52px; }
+  .home-research-header { margin-bottom: 24px; }
+  .home-research-header br,
+  .home-research-subtitle br { display: none; }
+  .home-research-updated { font-size: 0.85rem; margin-top: 12px; }
+  .home-flagship-card { padding: 22px 18px; border-radius: 18px; }
+  .home-flagship-left { margin-bottom: 20px; }
+  .home-flagship-heading { font-size: clamp(1.6rem, 7vw, 2rem); margin-bottom: 12px; }
+  .home-flagship-desc { font-size: 0.98rem; margin-bottom: 18px; }
+  .home-flagship-btn { padding: 12px 20px; font-size: 0.98rem; }
+  .home-flagship-metrics { grid-template-columns: minmax(0, 1fr); gap: 0; padding-top: 6px; }
+  .home-flagship-metric {
+    display: grid;
+    grid-template-columns: minmax(0, 40%) minmax(0, 1fr);
+    column-gap: 14px;
+    align-items: center;
+    padding: 14px 0;
+    border-top: 1px solid rgba(255, 254, 249, 0.14);
+  }
+  .home-flagship-metric:first-child { border-top: 0; }
+  .home-flagship-stat { font-size: clamp(2rem, 9vw, 2.5rem); margin-bottom: 0; }
+  .home-flagship-metric-desc { font-size: 0.92rem; }
+  .home-ppc-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; margin-top: 12px; }
+  .home-ppc-card { padding: 20px 18px; border-radius: 16px; }
+  .home-ppc-tag { margin-bottom: 8px; font-size: 0.92rem; }
+  .home-ppc-card-title { font-size: 1.35rem; margin-bottom: 8px; }
+  .home-ppc-stat { font-size: clamp(2.2rem, 10vw, 2.7rem); }
+  .home-ppc-desc { font-size: 0.98rem; margin-bottom: 14px; }
+  .home-workflow-grid { grid-template-columns: minmax(0, 1fr); margin-top: 12px; border-radius: 16px; }
+  .home-workflow-item { padding: 16px 18px; border-right: 0; border-bottom: 1px solid #dfe8da; }
+  .home-workflow-item:last-child { border-bottom: 0; }
+  .home-workflow-title { font-size: 1.3rem; }
+  .home-workflow-desc { margin-left: 30px; font-size: 0.96rem; }
+  .home-research-actions { margin-top: 22px; gap: 14px; flex-direction: column; }
+  .home-dark-pill-btn { padding: 14px 26px; font-size: 1rem; }
+  .home-light-pill-btn { font-size: 1rem; }
+
+  /* 8) ClientReviewsSection.css - one column */
+  .home-reviews-section { padding: 52px 16px 52px; }
+  .home-reviews-header { margin-bottom: 24px; }
+  .home-video-grid { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .home-video-card { border-radius: 16px; }
+  .home-video-media { height: clamp(190px, 52vw, 260px); }
+  .home-video-name { font-size: 1.4rem; }
+  .home-video-role { font-size: 0.98rem; }
+  .home-dark-reviews-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; margin-top: 24px; }
+  .home-dark-review-card { padding: 20px 18px 18px; border-radius: 16px; }
+  .home-dark-review-stat { font-size: clamp(2.4rem, 11vw, 3rem); }
+  .home-dark-review-quote { font-size: 0.98rem; margin-bottom: 16px; }
+  .home-reviews-toggle-wrap { margin-top: 24px; }
+  .home-show-all-btn { font-size: 1rem; padding: 13px 24px; }
+
+  /* 9) CompareSection.css - matrix still fits the screen */
+  .home-compare-section { padding: 44px 16px 36px; }
+  .home-compare-header { margin-bottom: 20px; }
+  .home-compare-subtitle { font-size: 0.98rem; }
+  .home-compare-table-wrap { border-radius: 14px; }
+  .home-compare-th-empty { width: 31%; }
+  .home-compare-th { padding: 12px 3px 10px; font-size: clamp(0.62rem, 2.1vw, 0.76rem); }
+  .home-compare-th.is-olifant { border-radius: 10px 10px 0 0; }
+  .home-compare-feature { padding: 12px 10px; }
+  .home-compare-feature-title { font-size: clamp(0.8rem, 2.6vw, 0.92rem); }
+  .home-compare-feature-sub { font-size: clamp(0.66rem, 2vw, 0.76rem); margin-top: 2px; }
+  .home-compare-cell { padding: 10px 3px; }
+  .home-compare-cell svg { width: 16px; height: 16px; }
+  .home-compare-cell-text { font-size: clamp(0.6rem, 2vw, 0.74rem); line-height: 1.3; overflow-wrap: normal; word-break: normal; }
+  .home-compare-row:last-child .home-compare-cell.is-olifant { border-radius: 0 0 10px 10px; }
+  .home-compare-key { gap: 16px; margin: 12px 0 16px; font-size: 0.85rem; }
+  .home-compare-summary { padding: 14px 16px; font-size: 0.95rem; border-radius: 14px; }
+
+  /* 10) FaqSection.css */
+  .home-faq-section { padding: 36px 16px 60px; }
+  .home-faq-title { margin-bottom: 24px; }
+  .home-faq-trigger { padding: 16px 2px; gap: 14px; }
+  .home-faq-question { font-size: 1rem; }
+  .home-faq-answer-wrap { padding: 0 6px 18px 2px; }
+  .home-faq-answer { font-size: 0.95rem; line-height: 1.6; }
+
+  /* 11) CtaBannerSection.css - steps stack, dashed line goes vertical */
+  .home-cta-banner-section { padding: 52px 18px 54px; }
+  .home-cta-banner-title { font-size: clamp(1.6rem, 6.8vw, 1.95rem); line-height: 1.16; }
+  .home-cta-banner-title br { display: none; }
+  .home-cta-banner-subtitle { font-size: 1rem; margin-bottom: 26px; }
+  .home-cta-steps { grid-template-columns: minmax(0, 1fr); gap: 20px; margin-bottom: 26px; }
+  .home-cta-steps::before { display: none; }
+  .home-cta-step { padding: 0 8px; }
+  .home-cta-step-num { margin-bottom: 10px; }
+  .home-cta-step-title { font-size: 1.1rem; }
+  .home-cta-step-desc { font-size: 0.96rem; max-width: 300px; }
+  .home-cta-banner-btn { width: 100%; max-width: 380px; font-size: 1.25rem; padding: 14px 20px; }
+  .home-cta-guarantee { font-size: 0.9rem; margin-top: 16px; }
+}
+
+
+/* ========  RESPONSIVE — SMALL MOBILE (max-width: 480px) ======== */
+@media (max-width: 480px) {
+  /* ALL SECTIONS */
+  .home-h2 { font-size: clamp(1.45rem, 7.2vw, 1.65rem); }
+  .home-lead { font-size: 0.92rem; }
+
+  /* 1) Intro.css */
+  .home-intro-section { padding: 30px 14px 24px; }
+  .home-intro-heading { font-size: clamp(1.5rem, 7.4vw, 1.75rem); }
+  .home-intro-subtext { font-size: 0.94rem; }
+  .home-intro-btn { width: 100%; max-width: 320px; font-size: 1.05rem; padding: 13px 16px; }
+  .home-intro-badge img { height: 30px; }
+  .home-intro-trust-sep { height: 30px; }
+
+  /* 2) CaseStudiesGrid.css */
+  .home-results-section { padding: 0 12px 36px; }
+  .home-result-card { padding: 14px 6px 14px; }
+  .home-result-logo-wrap { height: 38px; margin-bottom: 8px; }
+  .home-result-logo { max-width: clamp(76px, 28vw, 110px); max-height: 30px; }
+  .home-result-pill { font-size: 0.82rem; padding: 2px 8px; margin-bottom: 8px; }
+  .home-result-label { font-size: 0.8rem; }
+
+  /* 3) WhyOlifant.css */
+  .why-olifant-section { padding: 44px 14px 48px; }
+  .why-olifant-title { font-size: clamp(1.45rem, 7.2vw, 1.65rem); }
+  .why-card { padding: 20px 16px 18px; }
+  .why-card-heading { font-size: 1.3rem; }
+  .why-card-text { font-size: 0.94rem; }
+  .why-quote-text { font-size: 1rem; }
+  .why-founder-strip { padding: 18px 14px; }
+
+  /* 4) AmazonServicesSection.css */
+  .home-services-section { padding: 44px 14px 48px; }
+  .home-service-card { padding: 18px 16px 16px; }
+  .home-service-card-title { font-size: 1.3rem; }
+  .home-service-card-desc { font-size: 0.92rem; }
+  .home-ways-title { font-size: clamp(1.4rem, 7vw, 1.6rem); }
+  .home-way-card { padding: 18px 16px 16px; }
+  .home-way-title { font-size: 1.35rem; }
+  .home-way-desc { font-size: 0.92rem; }
+
+  /* 5) ResultsCaseStudies.css */
+  .results-showcase-section { padding: 44px 14px 44px; }
+  .results-card-media { height: clamp(150px, 48vw, 200px); }
+  .results-card-logo-box { min-width: 78px; height: 38px; }
+  .results-card-stat { font-size: clamp(2rem, 10.4vw, 2.4rem); }
+  .results-card-desc { font-size: 0.94rem; }
+  .results-all-btn { width: 100%; justify-content: center; }
+
+  /* 6) IndustriesSection.css */
+  .home-ind-section { padding: 42px 14px 46px; }
+  .home-ind-card { padding: 14px; }
+  .home-ind-card-title { font-size: 1rem; }
+  .home-ind-card-brands { font-size: 0.86rem; }
+
+  /* 7) ResearchSection.css */
+  .home-research-section { padding: 44px 14px 46px; }
+  .home-flagship-card { padding: 18px 14px; }
+  .home-flagship-heading { font-size: clamp(1.45rem, 7.2vw, 1.7rem); }
+  .home-flagship-metric { grid-template-columns: minmax(0, 38%) minmax(0, 1fr); column-gap: 10px; }
+  .home-flagship-stat { font-size: clamp(1.8rem, 9.4vw, 2.2rem); }
+  .home-flagship-metric-desc { font-size: 0.86rem; }
+  .home-ppc-card { padding: 18px 16px; }
+  .home-ppc-stat { font-size: clamp(2rem, 10.4vw, 2.4rem); }
+  .home-workflow-item { padding: 14px 16px; }
+  .home-dark-pill-btn { width: 100%; justify-content: center; max-width: 320px; }
+
+  /* 8) ClientReviewsSection.css */
+  .home-reviews-section { padding: 44px 14px 44px; }
+  .home-video-media { height: clamp(170px, 54vw, 230px); }
+  .home-video-badge { font-size: 0.82rem; padding: 5px 12px; top: 10px; left: 12px; }
+  .home-video-bottom { padding: 12px 14px; }
+  .home-video-name { font-size: 1.25rem; }
+  .home-dark-review-card { padding: 18px 16px 16px; }
+  .home-dark-review-quote { font-size: 0.94rem; }
+  .home-show-all-btn { width: 100%; max-width: 320px; justify-content: center; }
+
+  /* 9) CompareSection.css */
+  .home-compare-section { padding: 38px 12px 32px; }
+  .home-compare-th-empty { width: 28%; }
+  .home-compare-th { padding: 10px 2px 8px; font-size: clamp(0.56rem, 2.3vw, 0.68rem); }
+  .home-compare-feature { padding: 10px 7px; }
+  .home-compare-feature-title { font-size: clamp(0.74rem, 2.9vw, 0.84rem); }
+  .home-compare-feature-sub { display: none; }
+  .home-compare-cell { padding: 8px 2px; }
+  .home-compare-cell svg { width: 14px; height: 14px; }
+  .home-compare-cell-text { font-size: clamp(0.52rem, 2.1vw, 0.62rem); overflow-wrap: normal; word-break: normal; hyphens: manual; }
+  .home-compare-summary { font-size: 0.9rem; padding: 12px 14px; }
+
+  /* 10) FaqSection.css */
+  .home-faq-section { padding: 30px 14px 52px; }
+  .home-faq-question { font-size: 0.96rem; }
+  .home-faq-answer { font-size: 0.92rem; }
+
+  /* 11) CtaBannerSection.css */
+  .home-cta-banner-section { padding: 44px 14px 46px; }
+  .home-cta-banner-title { font-size: clamp(1.45rem, 7.2vw, 1.7rem); }
+  .home-cta-banner-subtitle { font-size: 0.94rem; }
+  .home-cta-step-title { font-size: 1.05rem; }
+  .home-cta-step-desc { font-size: 0.92rem; }
+  .home-cta-banner-btn { max-width: 100%; font-size: 1.12rem; padding: 13px 16px; }
+}

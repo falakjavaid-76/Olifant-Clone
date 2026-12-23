@@ -1,0 +1,390 @@
+.pb-ops {
+  background-color: #fef5da;
+  color: #19130d;
+  padding: 16px 24px 72px;
+  overflow-x: clip;
+}
+
+.pb-ops-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.pb-ops-box {
+  background-color: #fffef9;
+  border: 1px solid #e6dfc9;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+/* Top Bar */
+.pb-ops-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 20px;
+  background-color: #fffef9;
+}
+
+.pb-ops-bar-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #4f4740;
+  margin: 0;
+  font-family: Satoshi, Arial, sans-serif;
+}
+
+.pb-ops-bar-market {
+    background: #ffd046;
+    color: #19130d;
+    border-radius: 999px;
+    padding: 4px 10px;
+    font-family: Satoshi, Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    flex: none;
+}
+
+/* Main 2-Column Layout */
+.pb-ops-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.98fr);
+  gap: 16px;
+  padding: 18px;
+  align-items: stretch;
+}
+
+/* Left Side Card (#f7f4ec) */
+.pb-ops-left-card {
+  background-color: #f7f4ec;
+  border: 1px solid #e6dfc9;
+  border-radius: 14px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.pb-ops-label {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: #9a6b00;
+  margin: 0 0 10px;
+  font-family: Satoshi, Arial, sans-serif;
+}
+
+/* 6 Dark Pill-Shaped Capability Tiles (3x2 Grid) */
+.pb-ops-tiles {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.pb-ops-tile {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  background: #19130d;
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.pb-ops-tile-title {
+  font-family: Satoshi, Arial, sans-serif;
+  color: #ffd046;
+  font-size: 16px;
+  line-height: 1.15;
+  font-weight: 700;
+}
+
+.pb-ops-tile-desc {
+  font-family: Satoshi, Arial, sans-serif;
+  font-style: normal;
+  color: #d9d2c3;
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+/* Nested White Card (#ffffff) inside Left Card */
+.pb-ops-subcard {
+  background-color: #ffffff;
+  border: 1px solid #e6dfc9;
+  border-radius: 12px;
+  padding: 16px 18px;
+  flex: 1 1 auto;
+}
+
+.pb-ops-footprint-lead {
+  margin: 0 0 12px;
+  font-family: 'Wulkan Display', 'Times New Roman', serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #19130d;
+}
+
+.pb-ops-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pb-ops-chip {
+  background-color: #f7f4ec;
+  border: 1px solid #e2dccb;
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-family: Satoshi, Arial, sans-serif;
+  font-size: 11.5px;
+  font-weight: 500;
+  color: #2c2720;
+}
+
+.pb-ops-brands {
+  margin-top: 16px;
+}
+
+.pb-ops-brands-label {
+  margin-bottom: 8px;
+}
+
+.pb-ops-brand-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.pb-ops-brand-item {
+  background-color: #ffffff;
+  border: 1px solid #d5cfc0;
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-family: Satoshi, Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: #19130d;
+}
+
+.pb-ops-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: Satoshi, Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  color: #4b473f;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.pb-ops-link:hover {
+  color: #19130d;
+}
+
+/* Right Side: Dark Metric Card + White Listings Card */
+.pb-ops-right {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.pb-ops-metric-card {
+  background-color: #181715;
+  color: #fffef9;
+  border-radius: 14px;
+  padding: 18px 20px;
+}
+
+.pb-ops-metric-label {
+  margin: 0 0 8px;
+  font-family: Satoshi, Arial, sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #e6c36a;
+}
+
+.pb-ops-metric-num {
+  font-family: 'Wulkan Display', 'Times New Roman', serif;
+  font-size: clamp(38px, 4.2vw, 50px);
+  font-weight: 700;
+  line-height: 1;
+  color: #f3c65f;
+  margin-bottom: 8px;
+}
+
+.pb-ops-metric-desc {
+  margin: 0;
+  font-family: Satoshi, Arial, sans-serif;
+  font-size: 12px;
+  line-height: 1.45;
+  color: #dcd6ca;
+}
+
+/* White Listings Card (#ffffff) on Right */
+.pb-ops-listings-card {
+  background-color: #ffffff;
+  border: 1px solid #e6dfc9;
+  border-radius: 14px;
+  padding: 16px;
+  flex: 1 1 auto;
+}
+
+.pb-ops-listings {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pb-ops-listing {
+  background-color: #ffffff;
+  border: 1px solid #ece6d5;
+  border-radius: 10px;
+  padding: 8px 10px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: #19130d;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.pb-ops-listing:hover {
+  border-color: #19130d;
+  transform: translateY(-1px);
+}
+
+.pb-ops-thumb {
+  width: 60px;
+  height: 60px;
+  border-radius: 6px;
+  background-color: #ffffff;
+  border: 1px solid #ece6d5;
+  overflow: hidden;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pb-ops-thumb-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.pb-ops-listing-body {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.pb-ops-listing-brand {
+  display: block;
+  font-family: Satoshi, Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  color: #9a6b00;
+  margin-bottom: 1px;
+}
+
+.pb-ops-listing-text {
+  margin: 0;
+  font-family: Satoshi, Arial, sans-serif;
+  font-size: 11.5px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: #19130d;
+}
+
+.pb-ops-ext {
+  font-size: 12px;
+  font-weight: 700;
+  color: #6b6458;
+  flex-shrink: 0;
+}
+
+/* ==========================================================
+   RESPONSIVE  Media 
+   ========================================================== */
+   
+/* ========  RESPONSIVE — LAPTOP  (max-width: 1199px) ======== */
+@media (max-width: 1199px) {
+  .pb-ops,
+  .pb-ops *,
+  .pb-ops *::before,
+  .pb-ops *::after { box-sizing: border-box; }
+
+  .pb-ops { padding: 16px 24px clamp(56px, 6vw, 72px); }
+  .pb-ops-grid { gap: 14px; padding: 16px; }
+  .pb-ops-left-card,
+  .pb-ops-right,
+  .pb-ops-metric-card,
+  .pb-ops-listings-card { min-width: 0; }
+  .pb-ops-left-card { padding: 16px; }
+  .pb-ops-tile-title { font-size: clamp(14.5px, 1.5vw, 16px); }
+  .pb-ops-listing-body,
+  .pb-ops-listing-text { overflow-wrap: anywhere; }
+}
+
+/* ====== RESPONSIVE — TABLET  (max-width: 991px)  ======== */
+@media (max-width: 991px) {
+  .pb-ops-grid { grid-template-columns: minmax(0, 1fr); }
+  /* metric card + live listings sit side by side on tablet */
+  .pb-ops-right {
+    display: grid;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    gap: 14px;
+  }
+  .pb-ops-metric-card { display: flex; flex-direction: column; justify-content: center; }
+  .pb-ops-metric-num { font-size: clamp(34px, 5vw, 44px); }
+}
+
+/* ========  RESPONSIVE — MOBILE  (max-width: 767px)  ======== */
+@media (max-width: 767px) {
+  .pb-ops { padding: 12px 16px 48px; }
+  .pb-ops-bar { padding: 10px 14px; gap: 10px; }
+  .pb-ops-bar-title { font-size: 12.5px; line-height: 1.3; }
+  .pb-ops-bar-market { font-size: 10px; padding: 4px 9px; }
+  .pb-ops-grid { padding: 12px; gap: 12px; }
+  .pb-ops-left-card { padding: 14px; gap: 14px; border-radius: 12px; }
+  .pb-ops-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .pb-ops-tile { padding: 11px; border-radius: 12px; }
+  .pb-ops-tile-title { font-size: 15px; }
+  .pb-ops-tile-desc { font-size: 12px; }
+  .pb-ops-subcard { padding: 14px; }
+  .pb-ops-footprint-lead { font-size: 16.5px; }
+  .pb-ops-chip { font-size: 12px; padding: 5px 11px; }
+  .pb-ops-right { display: flex; flex-direction: column; gap: 12px; }
+  .pb-ops-metric-card { padding: 16px; }
+  .pb-ops-metric-num { font-size: clamp(34px, 9vw, 42px); }
+  .pb-ops-metric-desc { font-size: 12.5px; }
+  .pb-ops-listings-card { padding: 14px; }
+  .pb-ops-listing-text { font-size: 12.5px; }
+  .pb-ops-thumb { width: 52px; height: 52px; }
+}
+
+/* ========  RESPONSIVE — SMALL MOBILE (max-width: 480px) ======== */
+@media (max-width: 480px) {
+  .pb-ops { padding: 10px 12px 40px; }
+  .pb-ops-grid { padding: 10px; gap: 10px; }
+  .pb-ops-left-card { padding: 12px; }
+  .pb-ops-tile-title { font-size: 14px; }
+  .pb-ops-tile-desc { font-size: 11.5px; }
+  .pb-ops-subcard { padding: 12px; }
+  .pb-ops-footprint-lead { font-size: 15.5px; }
+  .pb-ops-brand-item { font-size: 11.5px; padding: 5px 12px; }
+  .pb-ops-thumb { width: 46px; height: 46px; }
+  .pb-ops-listing { gap: 10px; padding: 7px 8px; }
+}
+
+@media (max-width: 360px) {
+  .pb-ops-tiles { grid-template-columns: minmax(0, 1fr); }
+}

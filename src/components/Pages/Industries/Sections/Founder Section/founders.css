@@ -1,0 +1,467 @@
+.home-founders-section {
+  position: relative;
+  background: #fffef9;
+  color: #19130D;
+  padding: 56px 24px 80px;
+}
+
+
+.home-founders-section::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -1px;
+  height: 18px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='18'%3E%3Cpath d='M0 0 L12 12 L24 0 Z' fill='%23fef5da'/%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-size: 24px 18px;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.home-founders-container {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+/* Header */
+.home-founders-header {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.home-founders-eyebrow {
+  margin: 0 0 10px;
+  font-family: Satoshi, Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #777268;
+}
+
+.home-founders-heading {
+  margin-top: 0px;
+  margin-bottom: 10px;
+  padding-top: 0px;
+  font-family: "Wulkan Display", "Times New Roman", sans-serif;
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.16667;
+  color: #19130d;
+}
+
+.home-founders-subtext {
+  margin-top: 0px;
+  margin-bottom: 0px;
+  font-family: Satoshi, Arial, sans-serif;
+  font-size: 1.125rem;
+  font-weight: 500;
+  line-height: 1.45;
+  color: #4b473f;
+}
+
+/* 3 Founder Cards */
+.home-founders-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.home-founder-card {
+  background-color: #efece3;
+  border: 1px solid rgba(15, 11, 8, 0.12);
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.home-founder-card:hover {
+  transform: translateY(-2px);
+  border-color: #f5c542;
+  box-shadow: 0 10px 24px rgba(15, 11, 8, 0.08);
+}
+
+.home-founder-media {
+  position: relative;
+  height: 250px;
+  background-color: #241D17;
+  overflow: hidden;
+}
+
+.home-founder-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}
+
+.home-founder-stat-pill {
+  background-color: #feecb7;
+  margin-top: 1rem;
+  margin-left: 1.25rem;
+  position: absolute;
+  border: 1px solid rgb(80, 72, 64);
+  border-radius: 100vw;
+  padding: 0.45rem 1rem;
+  inset: 0% auto auto 0%;
+  font-family: Satoshi, Arial, sans-serif;
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: #19130d;
+}
+
+.home-founder-card-bottom {
+  padding: 16px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.home-founder-name {
+  color: #0f0b08;
+  text-align: left;
+  margin-top: 0px;
+  margin-bottom: 0px;
+  font-family: "Wulkan Display", "Times New Roman", sans-serif;
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.home-founder-role {
+  color: #3b352c;
+  margin-top: 2px;
+  margin-bottom: 0px;
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+.home-founder-play-img {
+  background-color: #ffd046;
+  justify-content: center;
+  align-items: center;
+  width: 3rem;
+  height: 3rem;
+  flex-shrink: 0;
+  display: flex;
+  border-radius: 100vw;
+}
+
+.home-founder-play-btn-img {
+  width: 1.15rem;
+  height: 1.15rem;
+  object-fit: contain;
+  object-position: center center;
+  display: block;
+  transition: transform 0.2s ease;
+}
+
+.home-founder-card:hover .home-founder-play-img {
+  transform: scale(1.08);
+}
+
+/* Video Lightbox Modal */
+.home-video-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(10, 8, 6, 0.94);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.home-video-close-btn {
+  position: fixed;
+  top: 20px;
+  right: 24px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  background-color: #F28C28;
+  color: #FFFFFF;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10001;
+}
+
+.home-video-modal-content {
+  width: 100%;
+  max-width: 960px;
+  aspect-ratio: 16 / 9;
+  background-color: #000000;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.home-video-player {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+}
+
+.home-video-placeholder {
+  color: #FEF5DA;
+  font-size: 0.9rem;
+  padding: 24px;
+  text-align: center;
+}
+
+/* ==========================================================
+   GLOBAL SAFETY (applies to every file below, no extra space / no side bar)
+   ========================================================== */
+   .home-founders-section{
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+   }
+
+   .home-founders-section * {
+    box-sizing: border-box;
+   }
+
+   .home-founder-card-img {
+    max-width: 100%;
+   }
+   
+/* ==========================================================
+   RESPONSIVE  Media 
+   ========================================================== */
+
+
+/* ========  RESPONSIVE — DESKTOP  (min-width: 1200px)  ======== */
+@media (min-width: 1200px) {
+  .home-founders-container {
+    max-width: 1120px;
+  }
+}
+
+/* ========  RESPONSIVE — LAPTOP  (max-width: 1199px) ======== */
+@media (max-width: 1199px) {
+  .home-founders-section {
+    padding: 52px 20px 72px;
+  }
+
+  .home-founders-header {
+    margin-bottom: 32px;
+  }
+
+  .home-founders-heading {
+    font-size: clamp(1.875rem, 3.8vw, 2.6rem);
+  }
+
+  .home-founders-grid {
+    gap: 16px;
+  }
+
+  .home-founder-media {
+    height: 230px;
+  }
+
+  .home-founder-name {
+    font-size: 1.25rem;
+  }
+}
+
+/* ====== RESPONSIVE — TABLET  (max-width: 991px)  ======== */
+@media (max-width: 991px) {
+  .home-founders-section {
+    padding: 44px 16px 60px;
+  }
+
+  .home-founders-heading {
+    font-size: clamp(1.75rem, 4vw, 2.25rem);
+  }
+
+  .home-founders-subtext {
+    font-size: 1rem;
+  }
+
+  .home-founders-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .home-founder-media {
+    height: auto;
+    aspect-ratio: 5 / 4;
+  }
+
+  .home-founder-stat-pill {
+    margin-top: 10px;
+    margin-left: 10px;
+    max-width: calc(100% - 20px);
+    padding: 0.35rem 0.7rem;
+    font-size: 0.68rem;
+    line-height: 1.25;
+  }
+
+  .home-founder-card-bottom {
+    padding: 12px 12px;
+    gap: 8px;
+  }
+
+  .home-founder-name {
+    font-size: 1.05rem;
+    line-height: 1.25;
+  }
+
+  .home-founder-role {
+    font-size: 0.8rem;
+  }
+
+  .home-founder-play-img {
+    width: 2.4rem;
+    height: 2.4rem;
+  }
+
+  .home-founder-play-btn-img {
+    width: 1rem;
+    height: 1rem;
+  }
+}
+
+/* ========  RESPONSIVE — MOBILE  (max-width: 767px)  ======== */
+@media (max-width: 767px) {
+  .home-founders-section {
+    padding: 38px 16px 52px;
+  }
+
+  .home-founders-header {
+    margin-bottom: 24px;
+  }
+
+  .home-founders-heading {
+    font-size: clamp(1.5rem, 6.4vw, 1.875rem);
+    margin-bottom: 8px;
+  }
+
+  .home-founders-subtext {
+    font-size: 0.9375rem;
+  }
+
+  .home-founders-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .home-founder-media {
+    aspect-ratio: 16 / 10;
+  }
+
+  .home-founder-stat-pill {
+    margin-top: 12px;
+    margin-left: 12px;
+    padding: 0.4rem 0.85rem;
+    font-size: 0.75rem;
+  }
+
+  .home-founder-card-bottom {
+    padding: 14px 16px;
+  }
+
+  .home-founder-name {
+    font-size: 1.2rem;
+  }
+
+  .home-founder-role {
+    font-size: 0.85rem;
+  }
+
+  .home-founder-play-img {
+    width: 2.75rem;
+    height: 2.75rem;
+  }
+
+  .home-video-modal-backdrop {
+    padding: 16px;
+  }
+
+  .home-video-close-btn {
+    top: 12px;
+    right: 12px;
+    width: 36px;
+    height: 36px;
+    font-size: 1rem;
+  }
+}
+
+/* ========  RESPONSIVE — SMALL MOBILE (max-width: 480px) ======== */
+@media (max-width: 480px) {
+  .home-founders-section {
+    padding: 30px 12px 44px;
+  }
+
+  .home-founders-header {
+    margin-bottom: 20px;
+  }
+
+  .home-founders-heading {
+    font-size: clamp(1.375rem, 7vw, 1.625rem);
+  }
+
+  .home-founders-subtext {
+    font-size: 0.875rem;
+  }
+
+  .home-founders-grid {
+    gap: 12px;
+  }
+
+  .home-founder-stat-pill {
+    margin-top: 10px;
+    margin-left: 10px;
+    max-width: calc(100% - 20px);
+    padding: 0.35rem 0.7rem;
+    font-size: 0.68rem;
+    line-height: 1.25;
+  }
+
+  .home-founder-card-bottom {
+    padding: 12px 14px;
+  }
+
+  .home-founder-name {
+    font-size: 1.1rem;
+  }
+
+  .home-founder-role {
+    font-size: 0.8rem;
+  }
+
+  .home-founder-play-img {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+
+  .home-video-modal-backdrop {
+    padding: 10px;
+  }
+
+  .home-video-modal-content {
+    border-radius: 6px;
+  }
+}
+
+
+
+

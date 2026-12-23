@@ -1,0 +1,257 @@
+.pb-diff {
+  --osw: url("data:image/svg+xml,%3Csvg viewBox='0 0 153 4' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M70.96 0C72.83 0 74.68 0 76.5 0C78.32 0 80.17 0 82.04 0C122.4 0 146.16 2.67 153 4C135.26 2.5 114.19 1.5 82.04 1.5C80.18 1.5 78.34 1.51 76.5 1.52C74.66 1.51 72.82 1.5 70.96 1.5C38.81 1.5 17.74 2.5 0 4C6.84 2.67 30.6 0 70.96 0Z'/%3E%3C/svg%3E");
+  position: relative;
+  background-color: #FFFEF9;
+  color: #19130d;
+  padding: 24px 24px 72px;
+  overflow-x: clip;
+}
+.pb-diff::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -1px;
+  height: 18px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='18'%3E%3Cpath d='M0 0 L12 12 L24 0 Z' fill='%23fef5da'/%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-size: 24px 18px;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.pb-diff-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+/* Header */
+.pb-diff-header {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.pb-diff-eyebrow {
+  display: block;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: #9a6b00;
+  margin-bottom: 12px;
+}
+
+.pb-diff-heading {
+  font-family: 'Wulkan Display', 'Times New Roman', serif;
+  font-weight: 500;
+  font-size: clamp(32px, 4vw, 48px);
+  line-height: 1.08;
+  text-align: center;
+  margin: 0 auto 14px;
+  max-width: 900px;
+  color: #19130d;
+}
+
+.pb-diff-subtext {
+  font-size: 18px;
+  line-height: 1.55;
+  color: #4f4740;
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 48px;
+  font-family: Satoshi, Arial, sans-serif;
+}
+
+/* 3x2 Cards Grid */
+.pb-diff-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+/* First 5 Cards Shared Background */
+.pb-diff-card {
+  background: #fff;
+  border: 1px solid #e6dfc9;
+  border-radius: 20px;
+  padding: 22px;
+  font-family: Satoshi, Arial, sans-serif;
+  color: #19130d;
+}
+
+/* 6th Card Distinct Background */
+.pb-diff-card--cta {
+  background: #fef5da;
+  border: 1px solid #e6dfc9;
+  border-radius: 20px;
+  padding: 22px;
+}
+
+.pb-diff-badge {
+  background: #19130d;
+  color: #ffd046;
+  border-radius: 8px;
+  padding: 4px 9px;
+  font-size: 13px;
+  font-weight: 700;
+  font-family: Satoshi, Arial, sans-serif;
+}
+
+.pb-diff-card-title {
+  font-family: 'Wulkan Display', 'Times New Roman', serif;
+  font-weight: 500;
+  font-size: 26px;
+  line-height: 1.15;
+  margin: 0 0 10px;
+  color: #19130d;
+}
+
+.pb-diff-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 8px;
+}
+
+.pb-diff-list-item {
+  font-family: Satoshi, Arial, sans-serif;
+  position: relative;
+  padding-left: 18px;
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: #4f4740;
+}
+
+.pb-diff-list-item:before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ffd046;
+  box-shadow: 0 0 0 1px #d1cdc7;
+}
+
+.pb-diff-cta-copy {
+  font-size: 15px;
+  line-height: 1.55;
+  color: #4f4740;
+  margin: 0 0 18px;
+  font-family: Satoshi, Arial, sans-serif;
+}
+
+.pb-diff-cta-link {
+  margin-top: auto;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: flex-start;
+  gap: 3px;
+  font-family: Satoshi, Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  color: #19130d;
+  text-decoration: none;
+}
+
+.pb-diff-cta-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.pb-diff-cta-osw {
+  display: block;
+  width: 100%;
+  height: 4px;
+  background-color: #19130d;
+  -webkit-mask-image: var(--osw);
+  mask-image: var(--osw);
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  opacity: 1;
+  transition: opacity 0.2s ease;
+}
+
+.pb-diff-cta-link:hover .pb-diff-cta-osw {
+  opacity: 0;
+}
+
+.pb-diff-bottom-note {
+  font-size: 13px;
+  color: #6b635b;
+  text-align: center;
+  margin: 26px auto 0;
+  max-width: 760px;
+  font-family: Satoshi, Arial, sans-serif;
+  line-height: 1.45;
+}
+
+/* ==========================================================
+   RESPONSIVE  Media 
+   ========================================================== */
+   
+/* ========  RESPONSIVE — LAPTOP  (max-width: 1199px) ======== */
+@media (max-width: 1199px) {
+  .pb-diff,
+  .pb-diff *,
+  .pb-diff *::before,
+  .pb-diff *::after { box-sizing: border-box; }
+
+  .pb-diff { padding: 24px 24px clamp(56px, 6vw, 72px); }
+  .pb-diff-header { padding: 0 clamp(0px, 2vw, 24px); }
+  .pb-diff-heading { font-size: clamp(28px, 3.9vw, 42px); }
+  .pb-diff-subtext { font-size: clamp(16px, 1.7vw, 17px); margin-bottom: clamp(32px, 4vw, 44px); }
+  .pb-diff-grid { gap: 16px; }
+  .pb-diff-card,
+  .pb-diff-card--cta { padding: 20px; min-width: 0; }
+  .pb-diff-card-title { font-size: clamp(21px, 2.3vw, 24px); }
+  .pb-diff-list-item { font-size: 14px; }
+}
+
+/* ====== RESPONSIVE — TABLET  (max-width: 991px)  ======== */
+@media (max-width: 991px) {
+  .pb-diff-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pb-diff-heading { font-size: clamp(27px, 4.6vw, 36px); }
+  .pb-diff-header { padding: 0; }
+}
+
+
+/* ========  RESPONSIVE — MOBILE  (max-width: 767px)  ======== */
+@media (max-width: 767px) {
+  .pb-diff { padding: 16px 18px 52px; }
+  .pb-diff-heading { font-size: clamp(25px, 6.6vw, 31px); line-height: 1.12; }
+  .pb-diff-subtext { font-size: 15.5px; margin-bottom: 28px; }
+  .pb-diff-grid { gap: 14px; }
+  .pb-diff-card,
+  .pb-diff-card--cta { padding: 18px 16px; border-radius: 16px; }
+  .pb-diff-card-title { font-size: 21px; margin-bottom: 8px; }
+  .pb-diff-list { gap: 7px; }
+  .pb-diff-list-item { font-size: 14px; line-height: 1.45; }
+  .pb-diff-cta-copy { font-size: 14.5px; margin-bottom: 14px; }
+  .pb-diff-bottom-note { font-size: 12.5px; margin-top: 22px; }
+}
+
+@media (max-width: 640px) {
+  .pb-diff-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* ========  RESPONSIVE — SMALL MOBILE (max-width: 480px) ======== */
+@media (max-width: 480px) {
+  .pb-diff { padding: 12px 14px 44px; }
+  .pb-diff-heading { font-size: clamp(23px, 7vw, 26px); }
+  .pb-diff-subtext { font-size: 14.5px; margin-bottom: 22px; }
+  .pb-diff-card,
+  .pb-diff-card--cta { padding: 16px 14px; }
+  .pb-diff-card-title { font-size: 20px; }
+  .pb-diff-list-item { font-size: 13.5px; padding-left: 16px; }
+  .pb-diff-badge { font-size: 12px; padding: 3px 8px; }
+}

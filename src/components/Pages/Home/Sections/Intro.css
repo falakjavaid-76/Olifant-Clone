@@ -1,0 +1,100 @@
+.home-intro-section {
+  background-color: var(--cs-cream);
+  color: var(--cs-ink);
+  padding: 72px 24px 44px;
+  text-align: center;
+}
+
+.home-intro-container {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.home-intro-heading {
+  margin: 0 auto 22px;
+  font-family: var(--cs-font-display);
+  font-size:   32px!important;;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+  color: var(--cs-ink);
+}
+
+.home-intro-subtext {
+  max-width: 680px;
+  margin: 0 auto 28px;
+  font-family: var(--cs-font-sans);
+  font-size: 1.375rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--cs-ink);
+}
+
+.home-intro-cta-wrap { margin-bottom: 20px; }
+
+/* button with the sliding fill */
+.home-intro-btn {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 16px 34px;
+  background: #FFD046;
+  color: #19130d;
+  border-radius: 999px;
+  font-family: var(--cs-font-display);
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1.3;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+.home-intro-btn::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 105%;
+  background: #19130d;
+  transform: translateX(-102%);
+  transition: transform 0.35s ease;
+}
+.home-intro-btn:hover { color: #FFD046; }
+.home-intro-btn:hover::before { transform: translateX(0); }
+
+
+.home-intro-guarantee {
+  margin: 0 0 26px;
+  font-family: var(--cs-font-sans);
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--cs-ink);
+}
+
+.home-intro-trust {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+}
+
+.home-intro-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 12px;
+  transition: border-color 0.2s ease;
+}
+.home-intro-badge:hover { border-color: var(--cs-ink); }
+.home-intro-badge img { display: block; height: 86px; width: auto; }
+
+.home-intro-trust-sep {
+  width: 1px;
+  height: 44px;
+  background: rgba(25, 19, 13, 0.22);
+}

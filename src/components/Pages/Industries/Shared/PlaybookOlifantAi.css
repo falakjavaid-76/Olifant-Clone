@@ -1,0 +1,278 @@
+.pb-oai {
+  background-color: #D0E0C9;
+  color: #19130d;
+  padding: 64px 24px 72px;
+  overflow-x: clip;
+  position: relative;
+}
+
+.pb-oai::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -1px;
+  height: 18px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='18'%3E%3Cpath d='M0 0 L12 12 L24 0 Z' fill='%230f0b08'/%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-size: 24px 18px;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.pb-oai-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+/* Centered Header */
+.pb-oai-header {
+  max-width: 680px;
+  margin: 0 auto 44px;
+  text-align: center;
+}
+
+.pb-oai-eyebrow {
+  color: #a7800e;
+  margin: 0 0 10px;
+  font-family: Satoshi, Arial, sans-serif;
+  font-size: .875rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.pb-oai-heading {
+  max-width: 71.25rem;
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 0;
+  padding-top: 0;
+  font-size: 3rem;
+  font-weight: 700;
+  font-family: Wulkan Display, Times New Roman, sans-serif;
+  line-height: 1.1875;
+}
+
+.pb-oai-subtext {
+  max-width: 57.125rem;
+  align-items: center;
+  margin-bottom:  0;
+  font-family: Satoshi, Arial, sans-serif;
+  font-size: 1.25rem;
+  font-weight: 400;
+  line-height: 1.375;
+  color: #19130d;
+}
+
+/* 3-Column Diagram Layout: [Left Callouts] [Center Stack] [Right Callout] */
+.pb-oai-diagram {
+  display: grid;
+  grid-template-columns: minmax(190px, 1fr) 250px minmax(190px, 1fr);
+  grid-template-rows: auto auto auto;
+  align-items: center;
+  justify-items: center;
+  max-width: 880px;
+  margin: 0 auto;
+}
+
+.pb-oai-stack {
+  grid-column: 2;
+  grid-row: 1 / span 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.pb-oai-layer {
+  width: 224px;
+  display: flex;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.pb-oai-layer-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+/* Pull dotted lines up/down slightly so they meet the actual isometric block edges
+   instead of leaving empty transparent image padding between them */
+.pb-oai-dotted-span {
+  width: 158px;
+  height: 62px;
+  margin-top: -95px;
+  margin-bottom: -43px;
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  position: relative;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.pb-oai-dotted-col {
+  width: 0;
+  height: 100%;
+  border-left: 2px dotted #2f2b25;
+}
+
+/* Left Callouts (Tech & Talent) */
+.pb-oai-callout {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  text-align: right;
+}
+
+.pb-oai-callout--top-left {
+  grid-column: 1;
+  grid-row: 1;
+  align-self: center;
+}
+
+.pb-oai-callout--bottom-left {
+  grid-column: 1;
+  grid-row: 3;
+  align-self: center;
+}
+
+.pb-oai-callout-head {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  width: 100%;
+  margin-bottom: 4px;
+}
+
+.pb-oai-callout-title {
+  font-family: "Wulkan Display", "Times New Roman", sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #19130d;
+  white-space: nowrap;
+}
+
+.pb-oai-pointer {
+  display: inline-flex;
+  align-items: center;
+  flex: 1;
+  max-width: 120px;
+  margin-right: -12px;
+}
+
+.pb-oai-pointer-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #19130d;
+  flex-shrink: 0;
+}
+
+.pb-oai-pointer-line {
+  height: 1.5px;
+  background-color: #2f2b25;
+  flex: 1;
+}
+
+.pb-oai-callout-desc {
+  margin: 0;
+  padding-right: 14px;
+  font-family: Satoshi, Arial, sans-serif;
+  font-size: .875rem;
+  font-weight: 400;
+  line-height: 1.2;
+  color: #3b352c;
+
+}
+
+/* Right "You are here!" Callout with Curved Arrow */
+.pb-oai-you-here {
+  grid-column: 3;
+  grid-row: 2;
+  justify-self: start;
+  padding-left: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+}
+
+.pb-oai-you-text {
+  font-family: "Wulkan Display", "Times New Roman", sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #19130d;
+}
+
+.pb-oai-you-arrow-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin-left: 6px;
+}
+
+
+/* Mobile Compact List */
+.pb-oai-mobile {
+  display: none;
+}
+
+/* ==========================================================
+   RESPONSIVE  Media 
+   ========================================================== */
+   
+/* ========  RESPONSIVE — LAPTOP  (max-width: 1199px) ======== */
+@media (max-width: 1199px) {
+  .pb-oai,
+  .pb-oai *,
+  .pb-oai *::before,
+  .pb-oai *::after { box-sizing: border-box; }
+
+  .pb-oai { padding: clamp(48px, 5.4vw, 64px) 24px clamp(52px, 5.8vw, 72px); }
+  .pb-oai-header { margin-bottom: clamp(30px, 3.8vw, 40px); }
+  .pb-oai-heading { font-size: clamp(1.75rem, 3.9vw, 2.5rem); }
+  .pb-oai-subtext { font-size: clamp(1rem, 1.8vw, 1.15rem); }
+  .pb-oai-diagram { grid-template-columns: minmax(0, 1fr) 250px minmax(0, 1fr); }
+}
+
+/* ====== RESPONSIVE — TABLET  (max-width: 991px)  ======== */
+@media (max-width: 991px) {
+  .pb-oai-heading { font-size: clamp(1.6rem, 4.6vw, 2.1rem); }
+  .pb-oai-callout-title,
+  .pb-oai-you-text { font-size: 1.6rem; }
+  .pb-oai-callout-desc { font-size: 0.8125rem; }
+  .pb-oai-pointer { max-width: 90px; }
+}
+
+/* ========  RESPONSIVE — MOBILE  (max-width: 767px)  ======== */
+@media (max-width: 768px) {
+  .pb-oai { padding: 40px 16px 46px; }
+  .pb-oai-header { margin-bottom: 22px; }
+  .pb-oai-heading { font-size: clamp(1.5rem, 6.6vw, 1.9rem); line-height: 1.15; }
+  .pb-oai-subtext { font-size: 0.9375rem; line-height: 1.45; }
+  .pb-oai-mobile { gap: 10px; }
+  .pb-oai-mobile-row { gap: 14px; padding: 12px 14px; border-radius: 14px; }
+  .pb-oai-mobile-img { width: 58px; height: 58px; }
+  .pb-oai-mobile-title { font-size: 15px; }
+  .pb-oai-mobile-sub { font-size: 13px; line-height: 1.35; }
+}
+
+/* ========  RESPONSIVE — SMALL MOBILE (max-width: 480px) ======== */
+@media (max-width: 480px) {
+  .pb-oai { padding: 34px 12px 40px; }
+  .pb-oai-heading { font-size: clamp(1.4rem, 7vw, 1.6rem); }
+  .pb-oai-subtext { font-size: 0.875rem; }
+  .pb-oai-mobile-row { gap: 12px; padding: 10px 12px; }
+  .pb-oai-mobile-img { width: 50px; height: 50px; }
+  .pb-oai-mobile-title { font-size: 14.5px; }
+  .pb-oai-mobile-sub { font-size: 12.5px; }
+}

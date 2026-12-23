@@ -1,0 +1,11 @@
+/* ==========================================================
+   amazon-ppc-management.css
+   Shared layout, theme and ALL responsive rules (laptop, tablet,
+   mobile, small mobile) live in amazon-shared.css.
+   Only page specific tweaks go below.
+   ========================================================== */
+@import '../../amazon-shared.css';
+
+/* PPC management: 5 column comparison table is wider, FAQ is a single centered column */
+.az-ppc-management .az-compare { max-width: 80rem; }
+.az-ppc-management .az-faq-layout { grid-template-columns: minmax(0, 880px); }

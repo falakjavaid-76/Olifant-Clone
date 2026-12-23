@@ -1,0 +1,10 @@
+/* ==========================================================
+   amazon-ppc-audit.css
+   Shared layout, theme and ALL responsive rules (laptop, tablet,
+   mobile, small mobile) live in amazon-shared.css.
+   Only page specific tweaks go below.
+   ========================================================== */
+@import '../../amazon-shared.css';
+
+/* Free PPC audit */
+.az-ppc-audit .az-hub span { font-size: 1.5rem; }

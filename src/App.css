@@ -1,0 +1,38 @@
+/* App Layout & Route Views */
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.route-main {
+  flex: 1 0 auto;
+  min-height: 50vh;
+  padding: 48px 28px;
+  max-width: 1240px;
+  width: 100%;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.route-meta {
+  opacity: 0.75;
+  margin-top: 8px;
+}
+
+.route-back-link {
+  margin-top: 20px;
+}
+
+/* ==========================================================
+   RESPONSIVE  Media 
+   ========================================================== */
+   
+/* ========  RESPONSIVE — LAPTOP  (max-width: 1199px) ======== */
+
+/* ====== RESPONSIVE — TABLET  (max-width: 991px)  ======== */
+
+
+/* ========  RESPONSIVE — MOBILE  (max-width: 767px)  ======== */
+
+/* ========  RESPONSIVE — SMALL MOBILE (max-width: 480px) ======== */

@@ -1,0 +1,7 @@
+/* ==========================================================
+   amazon-account-management.css
+   Shared styles are imported once; add page-only tweaks below.
+   ========================================================== */
+@import '../../amazon-shared.css';
+
+/* page-only rules for .az-account-management go here */

@@ -1,0 +1,486 @@
+.ind-faq {
+  background-color: #fffef9;
+  color: #19130d;
+  padding: 56px 24px 84px;
+  overflow-x: clip;
+}
+
+.ind-faq-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.ind-faq-header {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 48px;
+}
+
+.ind-faq-title {
+  margin-top: 0;
+  margin-bottom: 0;
+  padding-top: 0;
+  font-family: Wulkan Display, Times New Roman, sans-serif;
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.16667;
+  color: #19130d;
+}
+
+.ind-faq-subtitle {
+  margin-top: 0;
+  margin-bottom: 0;
+  font-family: Satoshi, Arial, sans-serif;
+  font-size: 1.375rem;
+  font-weight: 500;
+  line-height: 1.36364;
+  color: #3b352c!important;
+}
+
+/* 2-Column Layout */
+.ind-faq-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(300px, 1fr);
+  gap: 44px;
+  align-items: start;
+}
+
+/* Accordion List */
+.ind-faq-list {
+  border-top: 1px solid #d9d3c5;
+}
+
+.ind-faq-item {
+  background: transparent!important;
+  border: 0!important;
+  border-bottom: 1px solid #d9d4c7!important;
+  border-radius: 0!important;
+}
+
+.ind-faq-trigger {
+  width: 100%;
+  background: transparent;
+  border: none;
+  padding: 20px 4px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.ind-faq-question {
+  color: #19130d!important;
+  font-family: Satoshi, Arial, sans-serif!important;
+  font-size: 18px!important;
+  font-weight: 600!important;
+  line-height: 1.36!important;
+}
+
+.ind-faq-icon {
+  flex: 0 0 auto;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1;
+  color: #161512;
+}
+
+.ind-faq-answer {
+  text-align: left;
+  width: 100%;
+  font-style: normal;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  color: #19130d;
+  text-align: left;
+  width: 100%;
+  font-style: normal;
+  text-decoration: none;
+}
+
+.ind-faq-inline-link {
+  color: #161512;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.ind-faq-inline-link:hover {
+  opacity: 0.75;
+}
+
+/* Right Sticky CTA Card */
+.ind-faq-sidebar {
+  position: relative;
+  top: 24px;
+}
+
+.ind-faq-cta-card {
+  grid-column-gap: 1.5rem;
+  grid-row-gap: 1.5rem;
+  text-align: center;
+  background-color: #19130d;
+  border: 1px solid #504840;
+  border-radius: .75rem;
+  flex-flow: column;
+  justify-content: center;
+  align-items: center;
+  height: auto;
+  padding: 2.5rem;
+  display: flex;
+}
+
+.ind-faq-avatar-wrap {
+  width: 6rem;
+  height: 6rem;
+  border-radius: 50%;
+  background-color: #19130D;
+  overflow: hidden;
+  margin-bottom: 2px;
+}
+
+.ind-faq-avatar {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.ind-faq-person-name {
+  font-family: Satoshi, Arial, sans-serif;
+  margin: 0;
+  font-size: 22px;
+  line-height: 1.2;
+  font-weight: 700;
+  color: #ffd046;
+}
+
+.ind-faq-person-role {
+  font-size: 14px;
+  line-height: 1.2;
+  color: #fffef9;
+  margin: 2px 0 18px;
+}
+
+.ind-faq-card-heading {
+  margin-top: 0;
+  margin-bottom: 0;
+  font-family: Wulkan Display, Times New Roman, sans-serif;
+  font-size: 1.625rem;
+  font-weight: 700;
+  line-height: 1.23077;
+  color: #fffef9;
+}
+
+.ind-faq-card-desc {
+  margin: 0 0 24px;
+  max-width: 280px;
+  font-family: Satoshi, Arial, sans-serif;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #fffef9;
+}
+
+.ind-faq-cta-btn {
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+  grid-column-gap: .5rem;
+  grid-row-gap: .5rem;
+  background-color: #ffd046;
+  color: #19130d;
+  text-align: center;
+  border-radius: 8rem;
+  justify-content: center;
+  align-items: center;
+  margin-left: 1px;
+  padding: 1rem 2rem;
+  font-family: Wulkan Display, Times New Roman, sans-serif;
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.35;
+  text-decoration: none;
+  transition: color .2s ease;
+  display: flex;
+}
+
+.ind-faq-cta-btn::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 105%;
+  background-color: #fffef9;
+  transform: translateX(-102%);
+  transition: transform .35s ease;
+}
+
+.ind-faq-cta-btn:hover::before {
+  transform: translateX(0);
+}
+
+/* ==========================================================
+   GLOBAL SAFETY (applies to every file below, no extra space / no side bar)
+   ========================================================== */
+   .ind-faq {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+   }
+
+   .ind-faq * {
+    box-sizing: border-box;
+   }
+
+   .ind-faq-avatar {
+    max-width: 100%;
+   }
+
+   
+/* ==========================================================
+   RESPONSIVE  Media 
+   ========================================================== */
+/* ========  RESPONSIVE — DESKTOP  (min-width: 1200px)  ======== */
+@media (min-width: 1200px) {
+  .ind-faq-inner {
+    max-width: 1120px;
+  }
+}
+
+/* ========  RESPONSIVE — LAPTOP  (max-width: 1199px) ======== */
+@media (max-width: 1199px) {
+  .ind-faq {
+    padding: 52px 24px 76px;
+  }
+
+  .ind-faq-header {
+    margin-bottom: 40px;
+  }
+
+  .ind-faq-title {
+    font-size: clamp(1.875rem, 3.8vw, 2.6rem);
+  }
+
+  .ind-faq-subtitle {
+    font-size: 1.25rem;
+  }
+
+  .ind-faq-layout {
+    grid-template-columns: minmax(0, 1.4fr) minmax(280px, 1fr);
+    gap: 36px;
+  }
+
+  .ind-faq-question {
+    font-size: 17px !important;
+  }
+
+  .ind-faq-cta-card {
+    padding: 2rem;
+  }
+}
+
+/* ====== RESPONSIVE — TABLET  (max-width: 991px)  ======== */
+@media (max-width: 991px) {
+  .ind-faq {
+    padding: 44px 20px 64px;
+  }
+
+  .ind-faq-header {
+    margin-bottom: 32px;
+  }
+
+  .ind-faq-title {
+    font-size: clamp(1.75rem, 4vw, 2.25rem);
+  }
+
+  .ind-faq-subtitle {
+    font-size: 1.125rem;
+  }
+
+  .ind-faq-layout {
+    grid-template-columns: minmax(0, 1.3fr) minmax(250px, 1fr);
+    gap: 28px;
+  }
+
+  .ind-faq-trigger {
+    padding: 18px 4px;
+  }
+
+  .ind-faq-question {
+    font-size: 16px !important;
+  }
+
+  .ind-faq-answer {
+    font-size: 15px;
+    line-height: 23px;
+  }
+
+  .ind-faq-cta-card {
+    padding: 1.75rem 1.25rem;
+    grid-row-gap: 1.1rem;
+  }
+
+  .ind-faq-avatar-wrap {
+    width: 5rem;
+    height: 5rem;
+  }
+
+  .ind-faq-person-name {
+    font-size: 20px;
+  }
+
+  .ind-faq-card-heading {
+    font-size: 1.375rem;
+  }
+
+  .ind-faq-cta-btn {
+    font-size: 1.125rem;
+    padding: 0.875rem 1.5rem;
+  }
+}
+
+/* ========  RESPONSIVE — MOBILE  (max-width: 767px)  ======== */
+@media (max-width: 767px) {
+  .ind-faq {
+    padding: 38px 16px 52px;
+  }
+
+  .ind-faq-header {
+    margin-bottom: 24px;
+  }
+
+  .ind-faq-title {
+    font-size: clamp(1.5rem, 6.4vw, 1.875rem);
+    line-height: 1.2;
+    margin-bottom: 8px;
+  }
+
+  .ind-faq-subtitle {
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+
+  .ind-faq-layout {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .ind-faq-sidebar {
+    position: static;
+    top: 0;
+  }
+
+  .ind-faq-trigger {
+    padding: 15px 2px;
+    gap: 12px;
+  }
+
+  .ind-faq-question {
+    font-size: 15.5px !important;
+    line-height: 1.35 !important;
+  }
+
+  .ind-faq-icon {
+    font-size: 18px;
+  }
+
+  .ind-faq-answer {
+    font-size: 14.5px;
+    line-height: 22px;
+    padding: 0 2px 14px;
+    margin: 0;
+  }
+
+  .ind-faq-cta-card {
+    padding: 1.75rem 1.25rem;
+  }
+
+  .ind-faq-card-heading {
+    font-size: 1.375rem;
+  }
+
+  .ind-faq-card-desc {
+    max-width: 100%;
+    margin-bottom: 4px;
+  }
+
+  .ind-faq-cta-btn {
+    font-size: 1.0625rem;
+    padding: 0.8rem 1.5rem;
+  }
+}
+
+/* ========  RESPONSIVE — SMALL MOBILE (max-width: 480px) ======== */
+@media (max-width: 480px) {
+  .ind-faq {
+    padding: 30px 12px 44px;
+  }
+
+  .ind-faq-header {
+    margin-bottom: 20px;
+  }
+
+  .ind-faq-title {
+    font-size: clamp(1.375rem, 7vw, 1.625rem);
+  }
+
+  .ind-faq-subtitle {
+    font-size: 0.9375rem;
+  }
+
+  .ind-faq-layout {
+    gap: 24px;
+  }
+
+  .ind-faq-trigger {
+    padding: 13px 0;
+  }
+
+  .ind-faq-question {
+    font-size: 14.5px !important;
+  }
+
+  .ind-faq-answer {
+    font-size: 13.5px;
+    line-height: 21px;
+  }
+
+  .ind-faq-cta-card {
+    padding: 1.5rem 1rem;
+    grid-row-gap: 0.9rem;
+  }
+
+  .ind-faq-avatar-wrap {
+    width: 4.5rem;
+    height: 4.5rem;
+  }
+
+  .ind-faq-person-name {
+    font-size: 18px;
+  }
+
+  .ind-faq-card-heading {
+    font-size: 1.2rem;
+  }
+
+  .ind-faq-card-desc {
+    font-size: 12.5px;
+  }
+
+  .ind-faq-cta-btn {
+    width: 100%;
+    font-size: 1rem;
+    padding: 0.75rem 1rem;
+    margin-left: 0;
+  }
+}
+
+
+
+
