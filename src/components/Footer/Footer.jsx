@@ -31,7 +31,7 @@ const FOOTER_ZZ_BY_PATH = {
   '/amazon-recovery/account-health': 'zz-dark',
 
   
-
+  '/careers/ecommerce-account-manager': 'zz-cream',
   '/contact': 'zz-cream',
   '/resources/blog': 'zz-ivory',
 };
@@ -190,8 +190,7 @@ const Footer = () => {
           <div className="footer-col">
             <h3 className="footer-heading">INDUSTRIES</h3>
             <ul className="footer-links">
-              {/* File path: src/components/Pages/Industries/industries.jsx */}
-              <li><Link to="/industries">All industries</Link></li>
+            
               {/* File path: src/components/Pages/Industries/Supplements & Health/supplements.jsx */}
               <li><Link to="/industries/supplements">Supplements &amp; Health</Link></li>
               {/* File path: src/components/Pages/Industries/Beauty & Personal Care/beauty-personal-care.jsx */}
